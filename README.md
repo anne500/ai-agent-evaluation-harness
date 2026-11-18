@@ -2,6 +2,16 @@
 
 ![Project overview and reading map](assets/readme-overview.svg)
 
+**🟦 Learn AI · 🟩 Portfolio evidence · 🟪 PhD research · 🟠 Planned work**
+
+Evaluate a local two-tool agent with reproducible rules, execution checks, and a model judge.
+
+<a id="explore-the-project"></a>
+
+## 🧭 Explore the project
+
+[🟦 Base tutorial](#base-tutorial) · [🧩 Contributions](#contributions) · [🗺️ Roadmap](#learning-and-extension-roadmap) · [🏗️ Architecture](#architecture) · [🚀 Setup](#windows-powershell-setup) · [🧪 Results & verification](#recorded-results) · [🗂️ Evidence & guides](#evidence-map) · [🟪 Thesis connection](#thesis-connection) · [🎨 Visual standard](VISUAL_STYLE.md)
+
 🎨 [Shared architecture colors and diagram conventions](VISUAL_STYLE.md)
 
 > **📚 Tutorial foundation:** This learning project is based on [Darsh Shah's freeCodeCamp tutorial](https://www.freecodecamp.org/news/how-to-evaluate-ai-agents-with-an-llm-as-a-judge-harness-in-python/). See [Tutorial Acknowledgment and Attribution](#tutorial-acknowledgment-and-attribution) for the original source and the repository's extensions.
@@ -35,30 +45,29 @@ The badges report the latest recorded four-case run, not live CI status.
 > Tutorial and selected learning extensions are complete at this checkpoint.
 > Real-build studies and broader benchmarking remain planned.
 
+<a id="base-tutorial"></a>
+
 ## 🟦 Base tutorial
 
 The baseline evaluates a local two-tool agent with fixed cases, rule checks, and a model judge. The tutorial demonstrates a prompt change and rerun. [Darsh Shah’s freeCodeCamp tutorial: How to Evaluate AI Agents with an LLM-as-a-Judge Harness in Python](https://www.freecodecamp.org/news/how-to-evaluate-ai-agents-with-an-llm-as-a-judge-harness-in-python/)
 
-## 🧩 Extensions added in Project 3
+<a id="-extensions-added-in-project-3"></a>
 
-| Extension | What this project added |
-| --- | --- |
-| **Harness adaptations** | Added model configuration, bounded judge calls, strict verdict parsing, and separate reporting for errors and verdicts. |
-| **Execution validation** | Checked tool arguments, paired results, execution status, values, and the final answer. |
-| **Structured evidence** | Saved JSON runs and partial checkpoints with timing, metadata, and source hashes. |
-| **Judge calibration** | Recorded repeated same-model runs and an exploratory second-model comparison. |
-| **Synthetic BRI pilot** | Evaluated six build and release cases and preserved the two incomplete results alongside the four full passes. |
+<a id="contributions"></a>
+
+## 🧩 Tutorial baseline and contributions
+
+| Origin | Item | Scope or contribution | Verification |
+| --- | --- | --- | --- |
+| 🟦 Tutorial baseline | 📘 Four-case harness | Evaluates a two-tool local agent with rules and a model judge. | [Recorded results](#recorded-results) |
+| 🛠️ Adaptation | ⚙️ Harness controls | Configurable models, bounded judge calls, strict verdict parsing, and separate errors and verdicts. | [Judge diagnostics](#judge-diagnostics) |
+| 🧩 Implemented extension | 🧪 Execution validation | Checks tool arguments, paired results, execution status, values, and the final answer. | [Execution validation](#execution-validation-extension) |
+| 🧩 Implemented extension | 📦 Structured evidence | Saves JSON runs, timings, hashes, and partial checkpoints. | [Structured evidence](#structured-json-evidence) |
+| 🧩 Implemented extension | 🔎 Judge calibration | Records repeated same-model runs and an exploratory second-model comparison. | [Calibration](#judge-calibration-diagnostics) |
+| 🧩 Implemented extension | 📋 Synthetic BRI pilot | Evaluates six build and release cases, preserving incomplete results. | [Pilot results](#synthetic-build-release-and-integration-pilot) |
+| 🟠 Planned extension | 📈 Broader evaluation | Extend the benchmark and study identified real build artifacts. | [Research connection](#connection-to-build-release-and-integration-engineering) |
 
 See the [learning and extension roadmap](#learning-and-extension-roadmap) for the verification scope.
-
-<a id="explore-the-project"></a>
-
-## 🧭 Explore the project
-
-[🧩 Architecture](#architecture) · [🚀 Setup](#windows-powershell-setup) · [🧪 Results & verification](#recorded-results) · [🗂️ Evidence & guides](#evidence-map) · [🎨 Visual standard](VISUAL_STYLE.md)
-[Case 4](#case-4-correct-answer-missing-tool-then-judge-disagreement) ·
-[Setup](#windows-powershell-setup) ·
-[Evidence](#evidence-map) · [Roadmap](#learning-and-extension-roadmap)
 
 <a id="architecture"></a>
 
@@ -427,7 +436,7 @@ These synthetic fixtures are not thesis results or real repository build logs.
 
 ## 🧭 Learning and extension roadmap
 
-**🟦 Learn AI · 🟩 Portfolio evidence · 🟪 PhD research · 🟠 Planned work**
+![From fixed rule checks to inspected judge disagreement and synthetic build cases](docs/assets/learning-roadmap.svg)
 
 | Stage | Status | Deliverable |
 | --- | --- | --- |
@@ -440,6 +449,8 @@ These synthetic fixtures are not thesis results or real repository build logs.
 | 7. Judge calibration | ✅ Windows report inspected | 41 tests; 7/8 agreement, one false negative, zero judge errors |
 | 8. Repeated runs and model comparison | ✅ Repeat and exploratory comparison reports inspected | Qwen: 7/8 each in four runs; Llama: 6/8 in one run; same eight fixtures |
 | 9. BRI evaluation cases | ✅ Synthetic baseline inspected | 58 Windows tests; 4/6 full passes, missing detail citation and stale-evidence decision preserved |
+
+<a id="thesis-connection"></a>
 
 <a id="connection-to-build-release-and-integration-engineering"></a>
 

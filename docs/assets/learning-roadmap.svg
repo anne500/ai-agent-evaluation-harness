@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="343" viewBox="0 0 1080 343" role="img" aria-labelledby="title description">
+  <title id="title">Evaluation learning roadmap</title>
+  <desc id="description">From fixed rule checks to inspected judge disagreement and synthetic build cases. Four prompts and two tools; Rules and model verdicts. Tool execution and JSON; Calibration and repeat runs. Six synthetic scenarios; Four complete passes</desc>
+  <rect width="1080" height="343" rx="22" fill="#F8FAFC"/>
+  <path d="M22 0H1058Q1080 0 1080 22V126H0V22Q0 0 22 0" fill="#0F172A"/>
+  <g font-family="DejaVu Sans, Arial, sans-serif">
+    <text x="34" y="34" fill="#93C5FD" font-size="14" font-weight="700" letter-spacing="2">AI PROJECTS 71826 / PROJECT 03</text>
+    <text x="34" y="77" fill="#FFFFFF" font-size="36" font-weight="700">Evaluation learning roadmap</text>
+    <text x="34" y="105" fill="#CBD5E1" font-size="19">From fixed rule checks to inspected judge disagreement and synthetic build cases</text>
+    <g transform="translate(34 148)">
+      <rect width="324" height="163" rx="14" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+      <text x="20" y="31" fill="#1D4ED8" font-size="15" font-weight="700" letter-spacing="1">01 / BASELINE</text>
+      <text x="20" y="70" fill="#172554" font-size="20" font-weight="700">Score the agent</text>
+      <text x="20" y="107" fill="#172554" font-size="17">Four prompts and two tools</text>
+      <text x="20" y="137" fill="#172554" font-size="17">Rules and model verdicts</text>
+    </g>
+    <g transform="translate(378 148)">
+      <rect width="324" height="163" rx="14" fill="#DCFCE7" stroke="#15803D" stroke-width="2"/>
+      <text x="20" y="31" fill="#166534" font-size="15" font-weight="700" letter-spacing="1">02 / EXTENSIONS</text>
+      <text x="20" y="70" fill="#14532D" font-size="20" font-weight="700">Inspect disagreement</text>
+      <text x="20" y="107" fill="#14532D" font-size="17">Tool execution and JSON</text>
+      <text x="20" y="137" fill="#14532D" font-size="17">Calibration and repeat runs</text>
+    </g>
+    <g transform="translate(722 148)">
+      <rect width="324" height="163" rx="14" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/>
+      <text x="20" y="31" fill="#6D28D9" font-size="15" font-weight="700" letter-spacing="1">03 / BRI PILOT</text>
+      <text x="20" y="70" fill="#3B0764" font-size="20" font-weight="700">Evaluate build cases</text>
+      <text x="20" y="107" fill="#3B0764" font-size="17">Six synthetic scenarios</text>
+      <text x="20" y="137" fill="#3B0764" font-size="17">Four complete passes</text>
+    </g>
+  </g>
+</svg>
