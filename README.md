@@ -35,19 +35,22 @@ The badges report the latest recorded four-case run, not live CI status.
 > Tutorial and selected learning extensions are complete at this checkpoint.
 > Real-build studies and broader benchmarking remain planned.
 
+<a id="base-tutorial"></a>
+
 ## 🟦 Base tutorial
 
 The baseline evaluates a local two-tool agent with fixed cases, rule checks, and a model judge. The tutorial demonstrates a prompt change and rerun. [Darsh Shah’s freeCodeCamp tutorial: How to Evaluate AI Agents with an LLM-as-a-Judge Harness in Python](https://www.freecodecamp.org/news/how-to-evaluate-ai-agents-with-an-llm-as-a-judge-harness-in-python/)
 
 ## 🧩 Extensions added in Project 3
 
-| Extension | What this project added |
-| --- | --- |
-| **Harness adaptations** | Added model configuration, bounded judge calls, strict verdict parsing, and separate reporting for errors and verdicts. |
-| **Execution validation** | Checked tool arguments, paired results, execution status, values, and the final answer. |
-| **Structured evidence** | Saved JSON runs and partial checkpoints with timing, metadata, and source hashes. |
-| **Judge calibration** | Recorded repeated same-model runs and an exploratory second-model comparison. |
-| **Synthetic BRI pilot** | Evaluated six build and release cases and preserved the two incomplete results alongside the four full passes. |
+| Origin | Item | Scope or contribution | Verification |
+| --- | --- | --- | --- |
+| 🟦 Tutorial baseline | [Base tutorial](#base-tutorial) | Local two-tool agent evaluated with fixed cases, rules, and a model judge, including a prompt change and rerun. | [Baseline details](#base-tutorial) |
+| 🛠️ Adaptation | **Harness adaptations** | Added model configuration, bounded judge calls, strict verdict parsing, and separate reporting for errors and verdicts. | [Evidence](#recorded-results) |
+| 🧩 Extension | **Execution validation** | Checked tool arguments, paired results, execution status, values, and the final answer. | [Evidence](#execution-validation-extension) |
+| 🧩 Extension | **Structured evidence** | Saved JSON runs and partial checkpoints with timing, metadata, and source hashes. | [Evidence](#structured-json-evidence) |
+| 🧩 Extension | **Judge calibration** | Recorded repeated same-model runs and an exploratory second-model comparison. | [Evidence](#judge-calibration-diagnostics) |
+| 🧩 Extension | **Synthetic BRI pilot** | Evaluated six build and release cases and preserved the two incomplete results alongside the four full passes. | [Evidence](#synthetic-build-release-and-integration-pilot) |
 
 See the [learning and extension roadmap](#learning-and-extension-roadmap) for the verification scope.
 
