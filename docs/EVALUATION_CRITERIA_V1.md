@@ -27,7 +27,7 @@ flowchart TD
     C -->|No| P{"Strict score improves with no observed regressions?"}
     P -->|Yes| A["Accept a fixed-set improvement"]
     P -->|No| T["Report unchanged result or tradeoff"]
-    J["Judge calibration, scored separately"] --> U
+    J["Judge calibration, scored separately"] --> K["Report agreement, coverage and errors"]
     classDef process fill:#DBEAFE,stroke:#2563EB,color:#172554,stroke-width:2px;
     classDef model fill:#EDE9FE,stroke:#7C3AED,color:#3B0764,stroke-width:2px;
     classDef decision fill:#FEF3C7,stroke:#B45309,color:#78350F,stroke-width:2px;
@@ -39,7 +39,7 @@ flowchart TD
     class J model;
     class A output;
     class X failure;
-    class U,T neutral;
+    class U,T,K neutral;
 ```
 
 Judge results are a parallel diagnostic. They do not override a directly
