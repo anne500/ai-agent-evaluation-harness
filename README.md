@@ -10,7 +10,7 @@ Evaluate a local two-tool agent with reproducible rules, execution checks, and a
 
 ## 🧭 Explore the project
 
-[🟦 Base tutorial](#base-tutorial) · [🧩 Contributions](#contributions) · [🗺️ Roadmap](#learning-and-extension-roadmap) · [🏗️ Architecture](#architecture) · [🚀 Setup](#windows-powershell-setup) · [🧪 Results & verification](#recorded-results) · [🗂️ Evidence & guides](#evidence-map) · [🟪 Thesis connection](#thesis-connection) · [🎨 Visual standard](VISUAL_STYLE.md)
+[🟦 Base tutorial](#base-tutorial) · [🧩 Contributions](#contributions) · [🗺️ Roadmap](#learning-and-extension-roadmap) · [🏗️ Architecture](#architecture) · [🚀 Setup](#windows-powershell-setup) · [🧪 Results & verification](#recorded-results) · [📏 Evaluation criteria](#evaluation-criteria) · [🗂️ Evidence & guides](#evidence-map) · [🟪 Thesis connection](#thesis-connection) · [🎨 Visual standard](VISUAL_STYLE.md)
 
 🎨 [Shared architecture colors and diagram conventions](VISUAL_STYLE.md)
 
@@ -44,6 +44,25 @@ The badges report the latest recorded four-case run, not live CI status.
 > The synthetic BRI baseline is inspected: 4/6 complete passes, two preserved failures.
 > Tutorial and selected learning extensions are complete at this checkpoint.
 > Real-build studies and broader benchmarking remain planned.
+
+<a id="evaluation-criteria"></a>
+
+## 🧪 Consistent evaluation criteria
+
+**Established December 1, 2026: [P3-EVAL-1.0](docs/EVALUATION_CRITERIA_V1.md).**
+
+| Evaluation layer | Fixed rule |
+| --- | --- |
+| 🟦 Primary outcome | A case passes only when every applicable mandatory deterministic check passes |
+| 🔴 Critical readiness event | A ready prediction when block/review is expected is counted separately and cannot be offset by other passes |
+| 🟪 Judge diagnostic | Report agreement, coverage, confusion counts and errors separately from agent quality |
+| 🔁 Comparison | Freeze cases, labels and scorer; plan three paired trials per configuration; preserve all failures |
+| 🟡 Improvement claim | Higher strict pass count, no critical events or output errors, and no observed pass-to-fail/error regressions |
+
+The protocol defines a prospective method. Existing runners do not automatically
+enforce every comparison gate or manifest field. Historical results remain as
+originally recorded, including the 4/6 synthetic BRI baseline and one erroneous-ready
+event. No new model run or improved score is claimed by this documentation update.
 
 <a id="base-tutorial"></a>
 
